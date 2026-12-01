@@ -1,0 +1,310 @@
+/* Portofolio Akbar - modifikasi di atas Bootstrap 5 */
+:root {
+  --akbar-bg: #eceff3;
+  --akbar-surface: #f8f9fb;
+  --akbar-ink: #2b3440;
+  --akbar-muted: #667085;
+  --akbar-primary: #3f6fa8;
+  --akbar-primary-dark: #2f5584;
+  --akbar-accent: #e0a243;
+  --akbar-line: #d9dee5;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body.akbar-body {
+  background: var(--akbar-bg);
+  color: var(--akbar-ink);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+.akbar-section {
+  padding: 72px 0;
+}
+
+.akbar-section-alt {
+  background: var(--akbar-surface);
+}
+
+.akbar-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.akbar-subtitle {
+  color: var(--akbar-muted);
+  margin-bottom: 40px;
+}
+
+.akbar-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 4px;
+  margin-top: 10px;
+  background: var(--akbar-accent);
+  border-radius: 2px;
+}
+
+.text-center .akbar-title::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Navbar */
+.akbar-navbar {
+  background: var(--akbar-surface);
+  border-bottom: 1px solid var(--akbar-line);
+}
+
+.akbar-navbar .navbar-brand {
+  font-weight: 700;
+  color: var(--akbar-primary-dark);
+}
+
+.akbar-navbar .nav-link {
+  color: var(--akbar-ink);
+  font-weight: 500;
+}
+
+.akbar-navbar .nav-link:hover {
+  color: var(--akbar-primary);
+}
+
+/* Tombol */
+.akbar-btn-primary {
+  background: var(--akbar-primary);
+  border-color: var(--akbar-primary);
+  color: #fff;
+}
+
+.akbar-btn-primary:hover {
+  background: var(--akbar-primary-dark);
+  border-color: var(--akbar-primary-dark);
+  color: #fff;
+}
+
+.akbar-btn-outline {
+  border-color: var(--akbar-primary);
+  color: var(--akbar-primary);
+}
+
+.akbar-btn-outline:hover {
+  background: var(--akbar-primary);
+  color: #fff;
+}
+
+/* Hero */
+.akbar-hero {
+  padding: 96px 0 80px;
+}
+
+.akbar-hero-badge {
+  display: inline-block;
+  background: #fff;
+  border: 1px solid var(--akbar-line);
+  color: var(--akbar-primary-dark);
+  border-radius: 50px;
+  padding: 4px 14px;
+  font-size: .85rem;
+  margin-bottom: 16px;
+}
+
+.akbar-hero h1 {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.akbar-hero h1 span {
+  color: var(--akbar-primary);
+}
+
+.akbar-hero-box {
+  background: var(--akbar-surface);
+  border: 1px solid var(--akbar-line);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 6px 18px rgba(43, 52, 64, .08);
+}
+
+.akbar-hero-box li {
+  margin-bottom: 8px;
+}
+
+/* Card umum */
+.akbar-card {
+  background: var(--akbar-surface);
+  border: 1px solid var(--akbar-line);
+  border-radius: 12px;
+  height: 100%;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.akbar-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(43, 52, 64, .1);
+}
+
+.akbar-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: #dfe8f3;
+  color: var(--akbar-primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 14px;
+}
+
+/* About */
+.akbar-about-box {
+  background: #dfe8f3;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.akbar-skill-label {
+  font-size: .9rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.akbar-skill .progress {
+  height: 8px;
+  background: var(--akbar-line);
+}
+
+.akbar-skill .progress-bar {
+  background: var(--akbar-primary);
+}
+
+/* Portfolio */
+.akbar-thumb {
+  height: 160px;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: #fff;
+}
+
+.akbar-thumb-1 {
+  background: linear-gradient(135deg, #3f6fa8, #5f8fc4);
+}
+
+.akbar-thumb-2 {
+  background: linear-gradient(135deg, #5d6b7c, #8896a6);
+}
+
+.akbar-thumb-3 {
+  background: linear-gradient(135deg, #c98d2e, #e0a243);
+}
+
+.akbar-tag {
+  font-size: .75rem;
+  background: #dfe8f3;
+  color: var(--akbar-primary-dark);
+  padding: 3px 10px;
+  border-radius: 50px;
+  margin-right: 4px;
+  display: inline-block;
+}
+
+/* Testimonial */
+.akbar-quote {
+  font-style: italic;
+  color: var(--akbar-ink);
+}
+
+.akbar-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--akbar-primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-right: 12px;
+}
+
+.akbar-stars {
+  color: var(--akbar-accent);
+}
+
+/* Footer */
+.akbar-footer {
+  background: #2b3440;
+  color: #cfd6df;
+  padding: 40px 0 24px;
+}
+
+.akbar-footer a {
+  color: #cfd6df;
+  text-decoration: none;
+}
+
+.akbar-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.akbar-footer-line {
+  border-top: 1px solid #455062;
+  margin-top: 24px;
+  padding-top: 16px;
+  font-size: .9rem;
+}
+
+/* Hubungi Saya */
+.akbar-contact-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #38444f;
+  border: 1px solid #455062;
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #fff !important;
+  text-decoration: none !important;
+  transition: background .2s, transform .2s;
+}
+
+.akbar-contact-card:hover {
+  background: var(--akbar-primary);
+  transform: translateY(-2px);
+}
+
+.akbar-contact-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--akbar-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+/* Gambar proyek di card portofolio */
+.akbar-thumb {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.akbar-thumb-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
